@@ -1,3 +1,0 @@
-<div style="text-align: center;">
-<a href="https://github.com/tkxp200/VRCJapaneseInputter/wiki/%E9%80%81%E4%BF%A1%E5%85%88%E3%81%AE%E9%81%B8%E6%8A%9E#%E9%80%81%E4%BF%A1%E5%85%88%E3%81%AE%E9%81%B8%E6%8A%9E">導入方法→</a>
-</div>
