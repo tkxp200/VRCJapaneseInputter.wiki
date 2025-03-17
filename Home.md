@@ -1,4 +1,4 @@
-## VRCJapaneseInputter
+# VRCJapaneseInputter
 
 ## VRCJapaneseInputterについて
 
