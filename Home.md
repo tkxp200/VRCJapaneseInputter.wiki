@@ -1,0 +1,22 @@
+## VRCJapaneseInputterについて
+
+VRCJapaneseInputterはVRChat内での日本語入力をサポートするために作られました。
+
+Expressions Menuから開くことができ、VRChatのテキストチャット及びウィンドウへの送信ができます。
+
+ご利用にはWindows、SteamVR、VRChatのトラストランクNew User以上が必須となります。
+
+また同梱のunitypackageを使用する場合、Modular Avatarの導入が必要です。
+
+## 使い方
+
+Releaseページから最新版のzipファイルをダウンロードして、展開してください。
+
+同梱されているunitypackageをアバターのUnityプロジェクトで開いて、ShowVRCJPInputter.prefabをアバターにドラッグアンドドロップしてください。
+
+その後アバターをアップロードしてください。
+
+VRChatを起動したらVRCJapaneseInputter.exeを起動し、アバターのExpressions MenuのShowVRCJPInputterを選択するとキーボードが表示されます。
+
+またSteamVRのダッシュボードから設定を行うことができます。
+
