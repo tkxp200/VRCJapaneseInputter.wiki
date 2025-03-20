@@ -1,8 +1,5 @@
-# 導入方法
-
-## ダウンロード
-
- Releaseページもしくは[Booth](https://karasuworks.booth.pm/items/6706426)から最新版のzipファイルをダウンロードし、展開してください。
+ここではExpressions Menuからキーボードを表示させる方法を解説します。\
+スティック操作について干渉を避けたい場合や、どうしてもv1.0.0を使用したい場合は以下に従って導入してください。
 
 ## Unityでの導入
 
@@ -13,7 +10,7 @@
 >
 > また、VRChatのトラストランクがNew User以上でないとアバターのアップロードはできません。
 
-展開したフォルダのUnityPackageフォルダの中にあるVRCJPInputter.unitypackageをインポートしてください。
+[リリースページ](https://github.com/tkxp200/VRCJapaneseInputter/releases)からVRCJapaneseInputter.unitypackageをダウンロードし、インポートしてください。
 
 ![image](https://github.com/user-attachments/assets/f537f754-3e5b-4588-ade8-b4dd834e6e7f)
 
@@ -28,13 +25,9 @@ Gesture Manager等でExpressions MenuにShowVRCJPInputterが存在すること�
 
 ![image](https://github.com/user-attachments/assets/c61d2f18-3737-4d5e-a8ff-9a1d42fe5b0b)
 
-## アプリケーションの起動
+## キーボードの表示
 
-VRChatを起動したら、VRCJapaneseInputter.exeを起動してください。
+VRChatを起動したら、VRCJapaneseInputter.exeを起動してください。\
+Expressions MenuからShowVRCJPInputterを選択すると、キーボードが表示されます。
 
->[!NOTE]
-> 起動時にネットワークへのアクセスを許可するかどうかのポップアップが表示される場合があります。
-> 表示された場合、同意いただける方は許可をクリックしてください。
-
-next: [**使い方→**](https://github.com/tkxp200/VRCJapaneseInputter/wiki/%E4%BD%BF%E3%81%84%E6%96%B9#%E4%BD%BF%E3%81%84%E6%96%B9)
 
